@@ -1,0 +1,18 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "BE84EB654D54B3EE2355CEB973A8A90D",
+	"FriendlyName": "Large Wall Conversion",
+	"Description": "Adds crafting recipies to the players inventory to allow 4 normal walls to be crafted into a large one and vice versa.&cf_ugcID=1418498",
+	"Category": "UGC",
+	"CreatedBy": "",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "https://legacy.curseforge.com/ark-survival-ascended/mods/large-wall-conversion",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"ExplicitlyLoaded": true
+}
